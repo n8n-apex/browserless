@@ -11,7 +11,7 @@ cd deck && python3 -m http.server 8000
 
 Then open http://localhost:8000/APEX%20Fulfillment%20Deck.dc.html.
 
-`APEX Fulfillment Deck.pdf` is a 27-page export (one image per slide, 3840×2160) for sharing — text in it is not selectable.
+`APEX Fulfillment Deck.pdf` is a 26-page export (slide 26 "AI-first Playbook" left out) (one image per slide, 3840×2160) for sharing — text in it is not selectable.
 Navigate with ←/→, Space, Home/End or number keys.
 
 - `support.js`, `deck-stage.js`, `image-slot.js` — Claude Design runtime (generated, don't edit)
