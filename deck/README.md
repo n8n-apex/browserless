@@ -2,7 +2,16 @@
 
 Imported from Claude Design ("10x Output ohne 10x Team", 27 slides, 1920×1080).
 
-Open `APEX Fulfillment Deck.dc.html` in a browser (double-click works, or serve the folder statically).
+Serve the folder over HTTP and open the deck — double-clicking the file does **not** work, because the runtime
+loads `deck-stage.js` via `fetch()`, which browsers block on `file://`:
+
+```bash
+cd deck && python3 -m http.server 8000
+```
+
+Then open http://localhost:8000/APEX%20Fulfillment%20Deck.dc.html.
+
+`APEX Fulfillment Deck.pdf` is a 27-page export (one image per slide, 3840×2160) for sharing — text in it is not selectable.
 Navigate with ←/→, Space, Home/End or number keys.
 
 - `support.js`, `deck-stage.js`, `image-slot.js` — Claude Design runtime (generated, don't edit)
